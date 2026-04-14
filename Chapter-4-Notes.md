@@ -43,3 +43,8 @@ Some key vocabulary for this section:
   - Allows computers to run multiple applications at the same time.
   - Depends on the application to be responsible for using the processor then freeing it for access for other programs.
   - If one program gets stuck, it stops all other programs from working properly.
+- **Preemptive Multitasking**
+  - A multitasking mehtod in which the OS allots each application a certain amount of processor time and focibly takes control and give another application access 
+  - If an application crashes, the OS takes control of the processor and gives it to the correct program. 
+  - Programs can still crash but it does not stall the entire system. 
+    - Used in current OS versions

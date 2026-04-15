@@ -1,3 +1,4 @@
+The following sets of questions were created by Mr. Pedro Seanz at iCSI. All credit for these questions goes to him
 # Gimkit Question Export (From Screenshots)
 
 Export date: 2026-04-14
